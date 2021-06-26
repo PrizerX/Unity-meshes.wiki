@@ -1,0 +1,1 @@
+I have extracted a game called free fire and have opened that project in unity but I don't Know how to mix all the textures with all the meshes, Can Anyone help me to mix that? BTW I am a Beginner. :) 
